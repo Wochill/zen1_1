@@ -1,0 +1,11 @@
+/ {
+	chosen {
+		/* 删除uart0控制台配置，使用RTT替代 */
+		/delete-property/ zephyr,console;
+		/delete-property/ zephyr,shell-uart;
+	};
+};
+
+&i2c0 {
+	status = "disabled";
+};
